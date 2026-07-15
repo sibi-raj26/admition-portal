@@ -1,0 +1,10 @@
+Django>=5,<6
+gunicorn
+whitenoise
+pillow
+psycopg[binary]
+django-ratelimit
+openpyxl
+weasyprint
+django-environ
+

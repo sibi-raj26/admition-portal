@@ -1,0 +1,14 @@
+# Secrets / local config
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Database / media / collected static
+db.sqlite3
+media/
+staticfiles/
