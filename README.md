@@ -1,12 +1,12 @@
-# 🎓 College Management Portal
+# 🎓 College Admission Portal
 
-A web-based College Management Portal developed using **Django** that simplifies the management of students, colleges, admissions, and administrative tasks. The system provides separate dashboards and role-based access for administrators and students.
+A web-based **College Admission Portal** developed using **Django** that streamlines the college admission process. The system allows students to register, apply for admission, and track their application status, while administrators can manage colleges, admission applications, and notifications through a secure dashboard.
 
 ---
 
 ## 📌 Project Overview
 
-The College Management Portal is designed to digitize and automate the college admission and management process. It enables administrators to manage colleges, student records, and admission requests, while allowing students to register, apply for admissions, and track their application status.
+The College Admission Portal is designed to simplify and automate the admission process. It provides a user-friendly interface for students to submit applications online and enables administrators to efficiently review and manage admission requests.
 
 ---
 
@@ -23,15 +23,14 @@ The College Management Portal is designed to digitize and automate the college a
 ### 👨‍💼 Admin Module
 - Admin Dashboard
 - Manage Colleges
-- Manage Students
-- Review Admission Applications
-- Approve/Reject Admissions
-- Send Notifications
-- View System Statistics
+- View Student Applications
+- Approve or Reject Admissions
+- Manage Notifications
+- Monitor Admission Records
 
-### 🔐 Security Features
+### 🔒 Security
 - User Authentication
-- Role-Based Access Control (RBAC)
+- Role-Based Access Control
 - Session Management
 - Form Validation
 
@@ -53,7 +52,7 @@ The College Management Portal is designed to digitize and automate the college a
 ## 📂 Project Structure
 
 ```
-college_management_portal/
+college_admission/
 │── accounts/
 │── colleges/
 │── admissions/
@@ -62,8 +61,8 @@ college_management_portal/
 │── templates/
 │── static/
 │── media/
-│── db.sqlite3
 │── manage.py
+│── db.sqlite3
 │── requirements.txt
 │── README.md
 ```
@@ -72,25 +71,25 @@ college_management_portal/
 
 ## ⚙️ Installation
 
-### 1. Clone the repository
+### Clone the repository
 
 ```bash
-git clone https://github.com/sibi-raj26/college-management-portal.git
+git clone https://github.com/sibi-raj26/college-admission-portal.git
 ```
 
-### 2. Navigate to the project
+### Navigate to the project folder
 
 ```bash
-cd college-management-portal
+cd college-admission-portal
 ```
 
-### 3. Create a virtual environment
+### Create a virtual environment
 
 ```bash
 python -m venv venv
 ```
 
-### 4. Activate the virtual environment
+### Activate the virtual environment
 
 **Windows**
 
@@ -104,19 +103,19 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-### 5. Install dependencies
+### Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Apply migrations
+### Apply database migrations
 
 ```bash
 python manage.py migrate
 ```
 
-### 7. Run the development server
+### Run the development server
 
 ```bash
 python manage.py runserver
@@ -130,27 +129,25 @@ http://127.0.0.1:8000/
 
 ---
 
-## 📊 Modules
+## 📋 Modules
 
 - User Authentication
-- Student Management
+- Student Registration
 - College Management
-- Admission Management
-- Dashboard
+- Admission Application
+- Application Status Tracking
+- Admin Dashboard
 - Notifications
-- Admin Panel
 
 ---
 
-## 🎯 Future Enhancements
+## 🚀 Future Enhancements
 
 - Online Fee Payment
-- Email Notifications
-- PDF Admission Reports
-- Student Attendance Management
-- Result Management
-- AI-based Admission Recommendation
-- SMS Notifications
+- Email & SMS Notifications
+- Document Upload Verification
+- PDF Admission Confirmation
+- Admission Analytics Dashboard
 
 ---
 
@@ -160,7 +157,6 @@ http://127.0.0.1:8000/
 
 - BE Computer Science and Engineering
 - Nehru Institute of Technology
-- Python & Django Developer
 
 ---
 
